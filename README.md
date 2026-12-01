@@ -1,4 +1,4 @@
-[![arckhe-klingaimcp — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-klingaimcp/)
+[![arckhe-klingaimcp — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-klingaimcp/guia/index.html)
 
 # klingaimcp
 
